@@ -1,0 +1,6 @@
+{
+  "name": "Отбери ПК",
+  "description": "Весёлая стелс-аркада: отвлеки старшего брата, забери компьютер и успей поиграть в Майн!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
